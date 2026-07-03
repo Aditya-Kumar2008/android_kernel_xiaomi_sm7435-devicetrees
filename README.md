@@ -1,0 +1,1 @@
+# android_kernel_xiaomi_sm7435-devicetrees
